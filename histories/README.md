@@ -57,7 +57,7 @@ Places that are no landmark in the game were found on the map of 1906. The groun
   and dates and sums most of all (Woodley's St Agnes lighthouse reads "1660" and is printed 1680). Troutbeck's is very bad: look at the picture of the page.
 - English Heritage and Trinity House have a history page for each of their places.
 - The conservation area report of 2024 and the research framework of 2019 (in `sources.json`) are the best guides to who has written what.
-- The blog [A Lifetime of Islands](https://alifetimeofislands.blogspot.com/search/label/Isles%20of%20Scilly), suggested by Andy, has 22 posts on Scilly. All have been read and used. It is a visitor's own account and seldom says where a fact comes from, so its facts are given beside other sources where there are any.
+- The blog [A Lifetime of Islands](https://alifetimeofislands.blogspot.com/search/label/Isles%20of%20Scilly), suggested by Andy, has 23 posts on Scilly. All have been read and used. It is a visitor's own account and seldom says where a fact comes from, so its facts are given beside other sources where there are any.
 - Wikipedia's pages on Gugh, Bryher, Obadiah's Barrow and Tresco Heliport name old newspapers. Ask for its pages slowly: it refuses quick readers.
 - The Ordnance Survey's 25 inch map of about 1906, at the National Library of Scotland, names chapels, wells and stations. `tools/scenery/survey1906.py` in world shows how to get its tiles.
 
