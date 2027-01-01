@@ -1,0 +1,12 @@
+{
+  "name": "@scilly3d/data",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "The Isles of Scilly as data: land and seabed, 3D models, surfaces, sky, sounds and histories.",
+  "license": "SEE LICENSE IN README.md",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
