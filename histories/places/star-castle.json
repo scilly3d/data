@@ -230,9 +230,53 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Hugh House",
+      "parts": [
+        {
+          "says": "This house on the top of the hill above the town was built in 1792 for the officers of the Garrison.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 202"
+            },
+            {
+              "source": "conservation-2024",
+              "where": "page 52"
+            },
+            {
+              "source": "islands-st-marys"
+            }
+          ]
+        },
+        {
+          "says": "Augustus Smith lived in it before he built Tresco Abbey. It is now the office of the Duchy of Cornwall.",
+          "from": [
+            {
+              "source": "conservation-2024",
+              "where": "page 49"
+            },
+            {
+              "source": "conservation-2024",
+              "where": "page 52"
+            }
+          ]
+        }
+      ]
     }
   ],
   "links": [
+    {
+      "to": "tresco-abbey",
+      "says": "The house that Smith built next.",
+      "from": [
+        {
+          "source": "conservation-2024",
+          "where": "page 109"
+        }
+      ]
+    },
     {
       "to": "ennor-castle",
       "says": "Stone was taken from the old castle to build this one.",

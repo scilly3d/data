@@ -1,0 +1,246 @@
+{
+  "id": "white-island",
+  "name": "White Island",
+  "island": "St Martin's",
+  "about": "A cave, a great crack and old fields",
+  "at": [2495, -7460],
+  "up": 10,
+  "view": [2356, 107, -7161, -0.436, -0.28],
+  "sections": [
+    {
+      "title": "The island",
+      "parts": [
+        {
+          "says": "This is the most northerly of the islands. At low tide you can walk to it from St Martin's, over stones.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 271"
+            },
+            {
+              "source": "mothersole-1910",
+              "where": "page 171"
+            },
+            {
+              "source": "islands-white"
+            }
+          ]
+        },
+        {
+          "says": "The name is said to sound like “wit”, not “white”.",
+          "from": [
+            {
+              "source": "islands-white"
+            }
+          ]
+        },
+        {
+          "says": "Woodley couldn't guess where the name came from.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 271"
+            }
+          ]
+        },
+        {
+          "says": "In 1822 nothing was grown here. A few sheep and rabbits fed on it.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 271"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The cave",
+      "parts": [
+        {
+          "says": "On the east side a cave goes in under the ground. It is called Piper's Hole, or Underland Girt.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "pages 271 and 272"
+            },
+            {
+              "source": "mothersole-1910",
+              "where": "page 172"
+            },
+            {
+              "source": "os-1906"
+            }
+          ]
+        },
+        {
+          "says": "A customs officer told Troutbeck that he had gone in after smuggled goods. He went so far that he couldn't see the light from the entrance, and was afraid to go on.",
+          "from": [
+            {
+              "source": "troutbeck-1796",
+              "where": "page 111"
+            },
+            {
+              "source": "woodley-1822",
+              "where": "page 272"
+            }
+          ]
+        },
+        {
+          "says": "It was thought to be an old tin mine.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 272"
+            },
+            {
+              "source": "north-1850",
+              "where": "page 64"
+            }
+          ]
+        },
+        {
+          "says": "Some islanders said that a rock on the ground above marked how far in you could go.",
+          "from": [
+            {
+              "source": "north-1850",
+              "where": "page 64"
+            }
+          ]
+        },
+        {
+          "says": "When Woodley came the tide was pouring in between black walls. One puffin flew past him into the dark.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 273"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chad Girt",
+      "parts": [
+        {
+          "says": "A narrow inlet called Chad Girt almost cuts the island in two.",
+          "from": [
+            {
+              "source": "islands-white"
+            }
+          ]
+        },
+        {
+          "ours": "This is probably the great crack near the cave that Woodley described: about 160 yards long, and forty to sixty feet wide.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 274"
+            },
+            {
+              "source": "os-1906"
+            }
+          ]
+        },
+        {
+          "says": "Its cliffs interest geologists. They show an old beach, and layers laid down in the Ice Age.",
+          "from": [
+            {
+              "source": "islands-white"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "parts": [
+        {
+          "says": "There are lines of old fields by Porth Morran, the bay on the west side. Nobody is sure that crops were ever grown in them.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 109"
+            }
+          ]
+        },
+        {
+          "differ": "How many burial mounds are there?",
+          "versions": [
+            {
+              "says": "One, on the hill at the north end.",
+              "from": [
+                {
+                  "source": "woodley-1822",
+                  "where": "page 274"
+                }
+              ]
+            },
+            {
+              "says": "Several.",
+              "from": [
+                {
+                  "source": "os-1906"
+                },
+                {
+                  "source": "islands-white"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "says": "In 1822 there were several kilns along the shore for burning seaweed to make kelp. What is left of a kelp pit can still be seen on the west side.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 271"
+            },
+            {
+              "source": "islands-white"
+            },
+            {
+              "source": "conservation-2024",
+              "where": "page 151"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "pipers-hole",
+      "says": "The Piper's Hole on Tresco.",
+      "from": [
+        {
+          "source": "woodley-1822",
+          "where": "page 272"
+        }
+      ]
+    },
+    {
+      "to": "story-living-by-the-sea",
+      "says": "How kelp was made.",
+      "from": [
+        {
+          "source": "conservation-2024",
+          "where": "page 69"
+        }
+      ]
+    },
+    {
+      "to": "nances-of-tean",
+      "says": "The family who made the first kelp in Scilly.",
+      "from": [
+        {
+          "source": "borlase-1756",
+          "where": "page 52"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "who named it, and why"
+  ]
+}

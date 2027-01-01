@@ -28,7 +28,11 @@
         { "says": "There were additions and alterations in 1882, and a new chancel in 1897.", "from": [{ "source": "wiki-bryher" }] },
         { "says": "It was renovated in 1860 and 1861 and altered in 1897 and 1898.", "from": [{ "source": "wiki-listed-bryher" }] }
       ] },
-      { "says": "A new roof in 1930 was six feet higher than the old one. The stained glass was finished in 2007.", "from": [{ "source": "wiki-bryher" }] }
+      { "says": "A new roof in 1930 was six feet higher than the old one.", "from": [{ "source": "wiki-bryher" }] },
+      { "differ": "When did the church get its four stained glass windows?", "versions": [
+        { "says": "They were finished in 2007.", "from": [{ "source": "wiki-bryher" }] },
+        { "says": "In 2014. Before them there was a painted window.", "from": [{ "source": "islands-bryher" }] }
+      ] }
     ] },
     { "title": "Church and chapel", "parts": [
       { "says": "In 1910 Bryher was the only inhabited island with no clergyman living on it. One came over from Tresco for a service every Sunday afternoon and one evening in the week.", "from": [{ "source": "mothersole-1910", "where": "page 94" }] },
@@ -36,6 +40,7 @@
     ] }
   ],
   "links": [
+    { "to": "annekas-quay", "says": "The quay for low water. Church Quay, by the church, is for high water.", "from": [{ "source": "wiki-bryher" }] },
     { "to": "bryher-chapel", "says": "The chapel where, in 1910, the same people went on Sunday mornings and evenings.", "from": [{ "source": "mothersole-1910", "where": "page 95" }] }
   ],
   "missing": ["whether the chapel's people came here when the chapel closed"]

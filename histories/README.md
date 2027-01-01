@@ -49,7 +49,7 @@ A chapter is the same with no `island`, `at`, `up` or `view`: it has no sign, an
 
 <https://scilly3d.github.io/explore/?story=the-forge> opens one directly, and so does `?story=story-civil-war`.
 
-Places that are no landmark in the game were found on the map of 1906. The ground holds nothing to see yet at Tresco Priory, Harry's Walls, Ennor Castle and the tomb on Porth Hellick Down: none is modelled. Nor are the Old Man of Gugh, the Giant's Punchbowl and the Long Rock, the ruins on Rosevear, the Post Office's stonework, the Troy Town maze, St Warna's Well, the tombs at Innisidgen in any detail, the shrine on Nornour or the inside of Piper's Hole.
+Places that are no landmark in the game were found on the map of 1906. The ground holds nothing to see yet at Tresco Priory, Harry's Walls, Ennor Castle and the tomb on Porth Hellick Down: none is modelled. Nor are the Old Man of Gugh, the Giant's Punchbowl and the Long Rock, the ruins on Rosevear, the Post Office's stonework, the Troy Town maze, St Warna's Well, the tombs at Innisidgen in any detail, the shrine on Nornour, the inside of Piper's Hole, Obadiah's Barrow or the gallows on Hangman Island.
 
 ## Sources that can be read
 
@@ -57,6 +57,8 @@ Places that are no landmark in the game were found on the map of 1906. The groun
   and dates and sums most of all (Woodley's St Agnes lighthouse reads "1660" and is printed 1680). Troutbeck's is very bad: look at the picture of the page.
 - English Heritage and Trinity House have a history page for each of their places.
 - The conservation area report of 2024 and the research framework of 2019 (in `sources.json`) are the best guides to who has written what.
+- The blog [A Lifetime of Islands](https://alifetimeofislands.blogspot.com/search/label/Isles%20of%20Scilly), suggested by Andy, has 22 posts on Scilly. All have been read and used. It is a visitor's own account and seldom says where a fact comes from, so its facts are given beside other sources where there are any.
+- Wikipedia's pages on Gugh, Bryher, Obadiah's Barrow and Tresco Heliport name old newspapers. Ask for its pages slowly: it refuses quick readers.
 - The Ordnance Survey's 25 inch map of about 1906, at the National Library of Scotland, names chapels, wells and stations. `tools/scenery/survey1906.py` in world shows how to get its tiles.
 
 ## Places to do next
@@ -69,5 +71,6 @@ None is researched yet. What is said here is only why it looks promising, from t
 - **Signal Rock, Higher Town**, once News Rock, and the watch-house on Turfy Hill: St Martin's lookouts (conservation report, page 70).
 - **The schools**: Carn Thomas, 1854, and the one on Tresco that had been a chapel.
 - **Porth Killier**, St Agnes: a Bronze Age house and its rubbish heap in the cliff.
+- **The flying boats at Abbey Farm, Tresco**, in the First World War (research framework, page 232; conservation report, page 90).
 
 These are short. Much more would need new sources, such as the books the two reports cite.

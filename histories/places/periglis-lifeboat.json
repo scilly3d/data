@@ -129,6 +129,15 @@
   ],
   "links": [
     {
+      "to": "tins-walbert",
+      "says": "The daymark across the bay.",
+      "from": [
+        {
+          "source": "islands-tins-walbert"
+        }
+      ]
+    },
+    {
       "to": "st-agnes-church",
       "says": "The lifeboat's service boards hang there.",
       "from": [

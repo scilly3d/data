@@ -43,6 +43,14 @@
                   "where": "page 54"
                 }
               ]
+            },
+            {
+              "says": "In 1740, and again in 1748.",
+              "from": [
+                {
+                  "source": "islands-rat"
+                }
+              ]
             }
           ]
         }
@@ -79,6 +87,53 @@
             {
               "source": "conservation-2024",
               "where": "page 54, citing Berry 2011"
+            }
+          ]
+        },
+        {
+          "says": "It was made longer again in 1889 for the flower trade, by T. A. Dorrien-Smith, who held the islands then.",
+          "from": [
+            {
+              "source": "islands-rat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rat Island",
+      "parts": [
+        {
+          "says": "The long pier runs out to Rat Island, which was a heap of rocks with a little grass on it. Before that you could walk to it only at low water. There had been a small battery on it.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 229"
+            },
+            {
+              "source": "framework-2019",
+              "where": "page 227"
+            },
+            {
+              "source": "islands-rat"
+            }
+          ]
+        },
+        {
+          "says": "Woodley had asked for this in 1822. He was surprised that nobody had thought of it when the old pier was built.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 237"
+            }
+          ]
+        },
+        {
+          "says": "John Leland wrote in Tudor times of rats there that would eat a live horse.",
+          "from": [
+            {
+              "source": "mothersole-1910",
+              "where": "page 148"
             }
           ]
         }
@@ -146,6 +201,16 @@
         {
           "source": "north-1850",
           "where": "page 71"
+        }
+      ]
+    },
+    {
+      "to": "bishop-rock",
+      "says": "The stone for the lighthouse was shaped on Rat Island.",
+      "from": [
+        {
+          "source": "conservation-2024",
+          "where": "page 119"
         }
       ]
     }

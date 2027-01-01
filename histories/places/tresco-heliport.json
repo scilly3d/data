@@ -1,0 +1,112 @@
+{
+  "id": "tresco-heliport",
+  "name": "Tresco Heliport",
+  "island": "Tresco",
+  "about": "The way in by air",
+  "building": "w232505444",
+  "at": [-755, -4045],
+  "up": 8,
+  "view": [-724, 21, -3991, 0.524, -0.191],
+  "sections": [
+    {
+      "title": "Flying here",
+      "parts": [
+        {
+          "differ": "When did it open?",
+          "versions": [
+            {
+              "says": "On 26 April 1983. The chairman of British Airways opened it.",
+              "from": [
+                {
+                  "source": "wiki-tresco-heliport"
+                }
+              ]
+            },
+            {
+              "says": "In 1975.",
+              "from": [
+                {
+                  "source": "islands-tresco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Helicopters had been flying to St Mary's since 1964.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 218"
+            }
+          ]
+        },
+        {
+          "says": "Passengers went on to where they were staying in a trailer behind a tractor.",
+          "from": [
+            {
+              "source": "wiki-tresco-heliport"
+            }
+          ]
+        },
+        {
+          "says": "The footpath to the Abbey Garden crosses the landing field. Lights and bells warned walkers to keep off when a helicopter was coming.",
+          "from": [
+            {
+              "source": "wiki-tresco-heliport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stopping and starting",
+      "parts": [
+        {
+          "says": "The service ended in October 2012. A supermarket was built where the heliport in Penzance had been.",
+          "from": [
+            {
+              "source": "wiki-tresco-heliport"
+            },
+            {
+              "source": "islands-tresco"
+            }
+          ]
+        },
+        {
+          "says": "It began again in 2020, from a new place in Penzance.",
+          "from": [
+            {
+              "source": "wiki-tresco-heliport"
+            },
+            {
+              "source": "islands-tresco"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "tresco-abbey",
+      "says": "The house and garden next door.",
+      "from": [
+        {
+          "source": "wiki-tresco-heliport"
+        }
+      ]
+    },
+    {
+      "to": "story-twentieth-century",
+      "says": "Ships and planes to Scilly.",
+      "from": [
+        {
+          "source": "framework-2019",
+          "where": "page 218"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}
