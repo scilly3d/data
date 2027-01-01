@@ -99,6 +99,14 @@
                   "where": "page 60"
                 }
               ]
+            },
+            {
+              "says": "6.4 metres, which is 21 feet.",
+              "from": [
+                {
+                  "source": "islands-st-martins"
+                }
+              ]
             }
           ]
         },
@@ -194,6 +202,28 @@
           ]
         },
         {
+          "differ": "When did it come to light?",
+          "versions": [
+            {
+              "says": "About a century ago.",
+              "from": [
+                {
+                  "source": "conservation-2024",
+                  "where": "page 22"
+                }
+              ]
+            },
+            {
+              "says": "In 1989.",
+              "from": [
+                {
+                  "source": "islands-st-martins"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "says": "One suggestion is that it was an idol from Roman times.",
           "from": [
             {
@@ -280,6 +310,16 @@
     {
       "to": "story-wrecks-and-lights",
       "says": "Why ships needed it.",
+      "from": [
+        {
+          "source": "framework-2019",
+          "where": "page 216"
+        }
+      ]
+    },
+    {
+      "to": "tins-walbert",
+      "says": "A daymark of our own time, on St Agnes.",
       "from": [
         {
           "source": "framework-2019",

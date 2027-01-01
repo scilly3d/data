@@ -141,6 +141,24 @@
   ],
   "links": [
     {
+      "to": "obadiahs-barrow",
+      "says": "The grave on the other side of the hill.",
+      "from": [
+        {
+          "source": "islands-gugh"
+        }
+      ]
+    },
+    {
+      "to": "gugh-houses",
+      "says": "The only houses on Gugh.",
+      "from": [
+        {
+          "source": "islands-gugh"
+        }
+      ]
+    },
+    {
       "to": "long-rock",
       "says": "The other great standing stone.",
       "from": [

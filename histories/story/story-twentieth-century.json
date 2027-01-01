@@ -93,6 +93,17 @@
               "where": "page 218"
             }
           ]
+        },
+        {
+          "says": "They stopped in October 2012 and came back in 2020.",
+          "from": [
+            {
+              "source": "wiki-tresco-heliport"
+            },
+            {
+              "source": "islands-tresco"
+            }
+          ]
         }
       ]
     },
@@ -134,6 +145,14 @@
               "where": "page 224"
             }
           ]
+        },
+        {
+          "says": "The museum in Hugh Town closed in 2019, because its building was found to be unsafe. In 2025 it was still waiting for a new home.",
+          "from": [
+            {
+              "source": "islands-st-marys"
+            }
+          ]
         }
       ]
     }
@@ -155,6 +174,33 @@
         {
           "source": "framework-2019",
           "where": "page 217"
+        }
+      ]
+    },
+    {
+      "to": "tresco-heliport",
+      "says": "Where helicopters land on Tresco.",
+      "from": [
+        {
+          "source": "wiki-tresco-heliport"
+        }
+      ]
+    },
+    {
+      "to": "annekas-quay",
+      "says": "A quay built for a television programme in 1990.",
+      "from": [
+        {
+          "source": "wiki-bryher"
+        }
+      ]
+    },
+    {
+      "to": "gugh-houses",
+      "says": "One man farmed an island in the 1920s.",
+      "from": [
+        {
+          "source": "wiki-gugh"
         }
       ]
     },

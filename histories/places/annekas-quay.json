@@ -1,0 +1,109 @@
+{
+  "id": "annekas-quay",
+  "name": "Anneka's Quay",
+  "island": "Bryher",
+  "about": "Built by volunteers for a television programme",
+  "landmark": "Anneka's Quay",
+  "at": [-1729, -5250.5],
+  "up": 6,
+  "view": [-1686, 22, -5189, 0.611, -0.248],
+  "sections": [
+    {
+      "title": "Building it",
+      "parts": [
+        {
+          "says": "Volunteers built this quay in 1990 for the television programme Challenge Anneka.",
+          "from": [
+            {
+              "source": "wiki-bryher"
+            },
+            {
+              "source": "islands-bryher"
+            }
+          ]
+        },
+        {
+          "says": "Its other name is Bar Quay, or just Bar. The sand here was called The Bar on the map of 1906, which shows no quay.",
+          "from": [
+            {
+              "source": "wiki-bryher"
+            },
+            {
+              "source": "os-1906"
+            }
+          ]
+        },
+        {
+          "says": "The first one had a wooden deck, on hollow boxes filled with sand.",
+          "from": [
+            {
+              "source": "wiki-bryher"
+            }
+          ]
+        },
+        {
+          "says": "It was rebuilt in 2007. The Duchy of Cornwall was paying for work on quays on Bryher, St Agnes and St Martin's.",
+          "from": [
+            {
+              "source": "islands-bryher"
+            },
+            {
+              "source": "wiki-bryher"
+            }
+          ]
+        },
+        {
+          "says": "The rebuilding made it about 12 metres longer and gave it a concrete deck.",
+          "from": [
+            {
+              "source": "wiki-bryher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Two quays",
+      "parts": [
+        {
+          "says": "Boats use this one at low water, and Church Quay at high water.",
+          "from": [
+            {
+              "source": "wiki-bryher"
+            }
+          ]
+        },
+        {
+          "says": "Church Quay is the older. It is on a map published in 1889.",
+          "from": [
+            {
+              "source": "wiki-bryher"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "all-saints-bryher",
+      "says": "The church that Church Quay is named after.",
+      "from": [
+        {
+          "source": "wiki-bryher"
+        }
+      ]
+    },
+    {
+      "to": "hugh-town-quay",
+      "says": "Where many of the boats come from.",
+      "from": [
+        {
+          "source": "conservation-2024",
+          "where": "page 18"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

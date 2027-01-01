@@ -1,0 +1,185 @@
+{
+  "id": "obadiahs-barrow",
+  "name": "Obadiah's Barrow",
+  "island": "St Agnes",
+  "about": "A Bronze Age grave named after a landlord",
+  "at": [-1200, 1500],
+  "up": 4,
+  "view": [-1226, 34, 1537, -0.611, -0.281],
+  "sections": [
+    {
+      "title": "The name",
+      "parts": [
+        {
+          "says": "George Bonsor dug here in 1901. He was lodging with a farmer on St Agnes called Obadiah Hicks, and named the grave after him.",
+          "from": [
+            {
+              "source": "islands-gugh"
+            },
+            {
+              "source": "wiki-obadiahs-barrow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The grave",
+      "parts": [
+        {
+          "says": "It is a round mound with a stone passage that leads to a chamber.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 89"
+            },
+            {
+              "source": "wiki-obadiahs-barrow"
+            }
+          ]
+        },
+        {
+          "differ": "How wide is the mound?",
+          "versions": [
+            {
+              "says": "About seven metres.",
+              "from": [
+                {
+                  "source": "wiki-obadiahs-barrow"
+                }
+              ]
+            },
+            {
+              "says": "About ten metres. The same article gives both.",
+              "from": [
+                {
+                  "source": "wiki-obadiahs-barrow"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "says": "It seems to have been built into the bank of a field that was already there.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 75"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What was in it",
+      "parts": [
+        {
+          "says": "In the middle of the chamber was the skeleton of a man, crouched up.",
+          "from": [
+            {
+              "source": "wiki-obadiahs-barrow"
+            }
+          ]
+        },
+        {
+          "says": "Unburnt human bones lay on the stone floor. Above them, upside down, were pots holding burnt ones.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 89"
+            }
+          ]
+        },
+        {
+          "says": "There was also an awl, a small tool for making holes, of copper alloy.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 79, citing Hencken 1932"
+            }
+          ]
+        },
+        {
+          "says": "Bonsor's finds were said to have gone to the British Museum. For a long time nobody could find them there. They have since turned up.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 81"
+            },
+            {
+              "source": "framework-2019",
+              "where": "page 39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Today",
+      "parts": [
+        {
+          "says": "Volunteers keep the chamber clear of plants.",
+          "from": [
+            {
+              "source": "conservation-2024",
+              "where": "page 27"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "gugh-houses",
+      "says": "The houses below.",
+      "from": [
+        {
+          "source": "islands-gugh"
+        }
+      ]
+    },
+    {
+      "to": "old-man-of-gugh",
+      "says": "The standing stone over the hill.",
+      "from": [
+        {
+          "source": "islands-gugh"
+        }
+      ]
+    },
+    {
+      "to": "bants-carn",
+      "says": "Another grave that Bonsor dug.",
+      "from": [
+        {
+          "source": "conservation-2024",
+          "where": "page 24"
+        }
+      ]
+    },
+    {
+      "to": "porth-hellick",
+      "says": "And another.",
+      "from": [
+        {
+          "source": "conservation-2024",
+          "where": "page 24"
+        }
+      ]
+    },
+    {
+      "to": "story-first-islanders",
+      "says": "The people who built these graves.",
+      "from": [
+        {
+          "source": "framework-2019",
+          "where": "page 89"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "anything more about Obadiah Hicks"
+  ]
+}
