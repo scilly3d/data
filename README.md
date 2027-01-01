@@ -27,10 +27,10 @@ The buildings, paths, walls, trees and rocks that change along with that code ar
 
 ```bash
 npm test         # the histories: every source is listed, every link leads somewhere
-npm run build    # what is published, in dist/: public/, and the histories as one histories.json
+npm run build    # what is published, in dist/: public/, the histories as one histories.json, and files.json
 ```
 
-Node 22 or later; there is nothing to install. Every pull request is tested, and a merge to main is published within a few minutes. Pages already published read whatever is here, so give a file that changes its form a new name.
+Node 22 or later; there is nothing to install. Every pull request is tested, and a merge to main is published within a few minutes. `files.json` gives a hash for every file: the pages keep what they have fetched, and by it they see what has changed. Pages already published read whatever is here, so give a file that changes its form a new name.
 
 ## Licences
 
