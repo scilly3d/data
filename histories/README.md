@@ -1,7 +1,7 @@
 # Histories of buildings and places
 
 Asked for by Andy on 2026-12-31. They are read while flying round: the story of the islands in numbered chapters and a list of places on the menu, a sign over each place within 500 m, and a page that says what is known.
-They belong to the explorer, `explore.html`, and the rowing has none of them.
+They are shown by the explorer, the [explore](https://github.com/scilly3d/explore) repository.
 
 ## Andy's rules
 
@@ -24,19 +24,18 @@ Wikipedia's text may be reused under CC BY-SA 4.0, but is told in our own words 
 
 | File | What |
 |---|---|
-| `src/history/places/<id>.json` | one place; adding a file adds the place |
-| `src/history/story/story-<id>.json` | one chapter of the islands' story, from the drowned land to the twentieth century |
-| `src/history/sources.json` | every source, once: title, who by, year, a short name, address, rights |
-| `src/history/index.js` | gathers those three. The folder is plain data and imports nothing from the rest of the game |
-| `src/explore/history-page.js` | a place's page as HTML; no browser needed |
-| `src/explore/history.js` | the signs, the page and the list |
+| `places/<id>.json` | one place; adding a file adds the place |
+| `story/story-<id>.json` | one chapter of the islands' story, from the drowned land to the twentieth century |
+| `sources.json` | every source, once: title, who by, year, a short name, address, rights |
+| `../tools/histories.mjs` | gathers those three into `histories.json`, which is what is published |
+| `src/explore/history-page.js` | in explore: a place's page as HTML; no browser needed |
+| `src/explore/history.js` | in explore: the signs, the page and the list |
 
-`src/explore/index.js` starts it, gives it its place on the menu and keeps `story=` in the address. The rowing knows nothing of it.
-`test/history.test.js` fails if a statement has no source, a source is not listed, a link leads nowhere, or a place is not at its building.
+`test/histories.test.js` here, and world's and explore's tests, fail if a statement has no source, a source is not listed, a link leads nowhere, or a place is not at its building.
 
 A place:
 
-- `at` [x, z] and `up`, m above the land: where the sign's point is. `building` (`w` and its OpenStreetMap id) or `landmark` (its name in `src/scenery/landmarks.js`), if it is one.
+- `at` [x, z] and `up`, m above the land: where the sign's point is. `building` (`w` and its OpenStreetMap id) or `landmark` (its name in `src/scenery/landmarks.js` in world), if it is one.
 - `view` [x, y, z, yaw, pitch]: where it is seen from, aimed straight at it. The page and the menu are allowed for by themselves. The game's address gives these numbers as `fly=`.
 - `about`: one line for the list. It must be borne out by something on the page.
 - `sections`: each a `title` and `parts`. A part is one of
@@ -48,7 +47,7 @@ A place:
 
 A chapter is the same with no `island`, `at`, `up` or `view`: it has no sign, and opening it moves nobody. Its `name` starts with its number, which gives the order. Chapters and places link to one another.
 
-`explore.html?story=the-forge` opens one directly, and so does `?story=story-civil-war`.
+<https://scilly3d.github.io/explore/?story=the-forge> opens one directly, and so does `?story=story-civil-war`.
 
 Places that are no landmark in the game were found on the map of 1906. The ground holds nothing to see yet at Tresco Priory, Harry's Walls, Ennor Castle and the tomb on Porth Hellick Down: none is modelled. Nor are the Old Man of Gugh, the Giant's Punchbowl and the Long Rock, the ruins on Rosevear, the Post Office's stonework, the Troy Town maze, St Warna's Well, the tombs at Innisidgen in any detail, the shrine on Nornour or the inside of Piper's Hole.
 
@@ -58,7 +57,7 @@ Places that are no landmark in the game were found on the map of 1906. The groun
   and dates and sums most of all (Woodley's St Agnes lighthouse reads "1660" and is printed 1680). Troutbeck's is very bad: look at the picture of the page.
 - English Heritage and Trinity House have a history page for each of their places.
 - The conservation area report of 2024 and the research framework of 2019 (in `sources.json`) are the best guides to who has written what.
-- The Ordnance Survey's 25 inch map of about 1906, at the National Library of Scotland, names chapels, wells and stations. `tools/scenery/survey1906.py` shows how to get its tiles.
+- The Ordnance Survey's 25 inch map of about 1906, at the National Library of Scotland, names chapels, wells and stations. `tools/scenery/survey1906.py` in world shows how to get its tiles.
 
 ## Places to do next
 
