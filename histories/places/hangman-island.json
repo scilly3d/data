@@ -1,0 +1,157 @@
+{
+  "id": "hangman-island",
+  "name": "Hangman Island",
+  "island": "Bryher",
+  "about": "A rock with a grim name, and more than one story for it",
+  "at": [-1869, -5662],
+  "up": 5,
+  "view": [-1809, 40, -5558, 0.524, -0.181],
+  "sections": [
+    {
+      "title": "The name",
+      "parts": [
+        {
+          "says": "Parliament's army held Tresco after the fighting of 1651. It is said that some of its soldiers were hanged on this rock for mutiny.",
+          "from": [
+            {
+              "source": "troutbeck-1796",
+              "where": "page 127"
+            },
+            {
+              "source": "woodley-1822",
+              "where": "page 301"
+            },
+            {
+              "source": "mothersole-1910",
+              "where": "page 150"
+            }
+          ]
+        },
+        {
+          "differ": "Who was hanged?",
+          "versions": [
+            {
+              "says": "Mutinous soldiers.",
+              "from": [
+                {
+                  "source": "troutbeck-1796",
+                  "where": "page 127"
+                },
+                {
+                  "source": "mothersole-1910",
+                  "where": "page 150"
+                }
+              ]
+            },
+            {
+              "says": "Mutinous sailors, possibly by Admiral Blake.",
+              "from": [
+                {
+                  "source": "islands-hangman"
+                }
+              ]
+            },
+            {
+              "says": "A preacher and five of his hearers, after a sermon against the colonel's daughter. This is in one of Henry Whitfeld's tales, which are stories and not history.",
+              "from": [
+                {
+                  "source": "whitfeld-1852",
+                  "where": "page 126"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "differ": "Where does the name come from?",
+          "versions": [
+            {
+              "says": "From the hanging.",
+              "from": [
+                {
+                  "source": "woodley-1822",
+                  "where": "page 301"
+                },
+                {
+                  "source": "mothersole-1910",
+                  "where": "page 150"
+                }
+              ]
+            },
+            {
+              "says": "Perhaps from Cornish words, an-men, “the rock”.",
+              "from": [
+                {
+                  "source": "islands-hangman"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "says": "St Mary's had a Hangman Hill too, near Hugh Town. Troutbeck says that soldiers had been executed there for mutiny as well.",
+          "from": [
+            {
+              "source": "troutbeck-1796",
+              "where": "page 107"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The rock",
+      "parts": [
+        {
+          "says": "The gallows on top is modern.",
+          "from": [
+            {
+              "source": "islands-hangman"
+            }
+          ]
+        },
+        {
+          "says": "Troutbeck told ships coming into New Grimsby to anchor near this rock, in five to seven fathoms of water.",
+          "from": [
+            {
+              "source": "troutbeck-1796",
+              "where": "page 126"
+            }
+          ]
+        },
+        {
+          "says": "At low tide you can walk out from Bryher, over sand and then over boulders covered in seaweed. The last part is a scramble.",
+          "from": [
+            {
+              "source": "islands-hangman"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "cromwells-castle",
+      "says": "The tower across the channel, built after Parliament's army came.",
+      "from": [
+        {
+          "source": "mothersole-1910",
+          "where": "page 150"
+        }
+      ]
+    },
+    {
+      "to": "story-civil-war",
+      "says": "How Parliament took the islands.",
+      "from": [
+        {
+          "source": "eh-cromwells"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "a record of the hangings made at the time"
+  ]
+}

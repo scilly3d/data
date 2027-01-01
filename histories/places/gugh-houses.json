@@ -1,0 +1,174 @@
+{
+  "id": "gugh-houses",
+  "name": "The houses on Gugh",
+  "island": "St Agnes",
+  "about": "Curved roofs, and one man's island farm",
+  "building": "w234338247",
+  "at": [-1165, 1605],
+  "up": 9,
+  "view": [-1226, 26, 1648, -0.96, -0.172],
+  "sections": [
+    {
+      "title": "Building them",
+      "parts": [
+        {
+          "says": "These are the only two houses on Gugh. A Mr Cooper designed and built them in the 1920s.",
+          "from": [
+            {
+              "source": "islands-gugh"
+            },
+            {
+              "source": "wiki-gugh",
+              "where": "citing Parslow 2007"
+            }
+          ]
+        },
+        {
+          "says": "The roofs are curved so that gales would do them less harm.",
+          "from": [
+            {
+              "source": "islands-gugh"
+            }
+          ]
+        },
+        {
+          "says": "Cooper was a retired surveyor and engineer who had worked for the town of Wimbledon. He took a lease of the whole island and started a farm.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing The Cornishman 1933"
+            }
+          ]
+        },
+        {
+          "differ": "What was his first name?",
+          "versions": [
+            {
+              "says": "Charles.",
+              "from": [
+                {
+                  "source": "wiki-gugh",
+                  "where": "citing Parslow 2007"
+                }
+              ]
+            },
+            {
+              "says": "William.",
+              "from": [
+                {
+                  "source": "wiki-gugh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Before that it seems that nobody had lived on Gugh for centuries. People on St Agnes grazed their cattle on it.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing The Cornishman 1933"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The war with the gulls",
+      "parts": [
+        {
+          "says": "In 1925 Cooper wrote to a newspaper about the black-backed gulls. They attacked his cattle and sheep on the north end when they were nesting, and a valuable ram died.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing the Western Morning News 1925"
+            }
+          ]
+        },
+        {
+          "says": "He had shot at them constantly, and destroyed nearly 2,000 eggs.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing the Western Morning News 1925"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Afterwards",
+      "parts": [
+        {
+          "says": "Cooper died in September 1932. His will said that if he died on Gugh he should be buried on Kittern Hill, above the houses.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing The Cornishman 1932"
+            }
+          ]
+        },
+        {
+          "says": "His animals and crops were sold by auction on the island that October. There were 80 chickens, 69 pigs, 3 cattle and 2 horses. The buyer could also dig up two acres of narcissus bulbs.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing the Western Morning News 1932"
+            }
+          ]
+        },
+        {
+          "says": "In September 1933 a fire burned on Gugh for a week. It was said to be alight from end to end. The farmhouse was saved.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing The Cornishman 1933"
+            }
+          ]
+        },
+        {
+          "says": "By then a couple from St Martin's were living here and growing flowers. They were the only people on the island.",
+          "from": [
+            {
+              "source": "wiki-gugh",
+              "where": "citing The Cornishman 1933"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "obadiahs-barrow",
+      "says": "The grave on the slope just above.",
+      "from": [
+        {
+          "source": "islands-gugh"
+        }
+      ]
+    },
+    {
+      "to": "old-man-of-gugh",
+      "says": "The standing stone over the hill.",
+      "from": [
+        {
+          "source": "islands-gugh"
+        }
+      ]
+    },
+    {
+      "to": "turks-head",
+      "says": "On the near side of the sand bar.",
+      "from": [
+        {
+          "source": "woodley-1822",
+          "where": "page 332"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "whether Cooper was buried on Kittern Hill"
+  ]
+}

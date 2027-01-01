@@ -193,6 +193,16 @@
   ],
   "links": [
     {
+      "to": "hangman-island",
+      "says": "The rock in the channel, and its stories.",
+      "from": [
+        {
+          "source": "mothersole-1910",
+          "where": "page 150"
+        }
+      ]
+    },
+    {
       "to": "king-charless-castle",
       "says": "The older fort on the hill above.",
       "from": [

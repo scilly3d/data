@@ -116,6 +116,41 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The Nag's Head",
+      "parts": [
+        {
+          "says": "On higher ground near the bay is a strange rock called the Nag's Head.",
+          "from": [
+            {
+              "source": "north-1850",
+              "where": "page 44"
+            },
+            {
+              "source": "islands-st-agnes"
+            }
+          ]
+        },
+        {
+          "says": "Mothersole said that no horse on sea or land ever had a head of that shape.",
+          "from": [
+            {
+              "source": "mothersole-1910",
+              "where": "page 65"
+            }
+          ]
+        },
+        {
+          "says": "It was thought to have been worshipped in ancient times, as there is a ring of stones round it.",
+          "from": [
+            {
+              "source": "mothersole-1910",
+              "where": "page 65"
+            }
+          ]
+        }
+      ]
     }
   ],
   "links": [

@@ -97,6 +97,16 @@
       ]
     },
     {
+      "to": "white-island",
+      "says": "The Piper's Hole by St Martin's.",
+      "from": [
+        {
+          "source": "woodley-1822",
+          "where": "page 272"
+        }
+      ]
+    },
+    {
       "to": "peninnis",
       "says": "The other Piper's Hole is near Peninnis Head.",
       "from": [

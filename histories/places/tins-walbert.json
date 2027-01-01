@@ -1,0 +1,108 @@
+{
+  "id": "tins-walbert",
+  "name": "Tins Walbert daymark",
+  "island": "St Agnes",
+  "about": "It looks old, and was built in 2002",
+  "at": [-2657.5, 1218.5],
+  "up": 9,
+  "view": [-2687, 20, 1202, -2.094, -0.175],
+  "sections": [
+    {
+      "title": "The daymark",
+      "parts": [
+        {
+          "says": "This is a mark for ships to steer by. It was finished on 1 May 2002.",
+          "from": [
+            {
+              "source": "framework-2019",
+              "where": "page 216"
+            }
+          ]
+        },
+        {
+          "says": "A firm called Seacore built it for Trinity House, which looks after lighthouses.",
+          "from": [
+            {
+              "source": "islands-tins-walbert"
+            }
+          ]
+        },
+        {
+          "says": "It is a painted wall, made stronger inside and fixed to the granite. It can be seen from 8 kilometres away.",
+          "from": [
+            {
+              "source": "islands-tins-walbert"
+            }
+          ]
+        },
+        {
+          "says": "One visitor saw it from the beach and took it for a chapel. Even close up, they thought it had been there for centuries.",
+          "from": [
+            {
+              "source": "islands-tins-walbert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The rocks",
+      "parts": [
+        {
+          "says": "Tins Walbert is a small island beyond another, Burnt Island. You can walk out to both when the tide is low.",
+          "from": [
+            {
+              "source": "islands-tins-walbert"
+            },
+            {
+              "source": "islands-burnt"
+            }
+          ]
+        },
+        {
+          "says": "Woodley wrote in 1822 that the sea goes all round Burnt Island at high water.",
+          "from": [
+            {
+              "source": "woodley-1822",
+              "where": "page 328"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "to": "daymark",
+      "says": "The daymark on St Martin's, more than 300 years older.",
+      "from": [
+        {
+          "source": "framework-2019",
+          "where": "page 216"
+        }
+      ]
+    },
+    {
+      "to": "st-agnes-lighthouse",
+      "says": "The old light on the hill.",
+      "from": [
+        {
+          "source": "framework-2019",
+          "where": "page 216"
+        }
+      ]
+    },
+    {
+      "to": "periglis-lifeboat",
+      "says": "Across the bay.",
+      "from": [
+        {
+          "source": "islands-tins-walbert"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "what the name Tins Walbert means, and why Burnt Island is called that"
+  ]
+}

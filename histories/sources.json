@@ -332,5 +332,122 @@
     "short": "photograph of 2015, Flickr",
     "url": "https://www.flickr.com/photos/traumahawk/20975324095/",
     "rights": "Only linked. The photograph is not shown here"
+  },
+  "wiki-gugh": {
+    "title": "Gugh",
+    "by": "Wikipedia contributors",
+    "short": "Wikipedia, Gugh",
+    "url": "https://en.wikipedia.org/wiki/Gugh",
+    "rights": "CC BY-SA 4.0"
+  },
+  "wiki-obadiahs-barrow": {
+    "title": "Obadiah's Barrow",
+    "by": "Wikipedia contributors",
+    "short": "Wikipedia, Obadiah's Barrow",
+    "url": "https://en.wikipedia.org/wiki/Obadiah%27s_Barrow",
+    "rights": "CC BY-SA 4.0"
+  },
+  "wiki-tresco-heliport": {
+    "title": "Tresco Heliport",
+    "by": "Wikipedia contributors",
+    "short": "Wikipedia, Tresco Heliport",
+    "url": "https://en.wikipedia.org/wiki/Tresco_Heliport",
+    "rights": "CC BY-SA 4.0"
+  },
+  "islands-hangman": {
+    "title": "A Lifetime of Islands: Hangman Island",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2025,
+    "short": "A Lifetime of Islands, Hangman Island",
+    "url": "https://alifetimeofislands.blogspot.com/2025/04/island-533-hangman-island-bryher-isles.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-white": {
+    "title": "A Lifetime of Islands: White Island",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2014,
+    "short": "A Lifetime of Islands, White Island",
+    "url": "https://alifetimeofislands.blogspot.com/2014/04/island-221-white-island-st-martins.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-gugh": {
+    "title": "A Lifetime of Islands: Gugh",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2011,
+    "short": "A Lifetime of Islands, Gugh",
+    "url": "https://alifetimeofislands.blogspot.com/2011/03/island-50-gugh-isle-of-scilly.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-tins-walbert": {
+    "title": "A Lifetime of Islands: Tins Walbert",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2014,
+    "short": "A Lifetime of Islands, Tins Walbert",
+    "url": "https://alifetimeofislands.blogspot.com/2014/04/island-213-tins-walbert-st-agnes-isles.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-burnt": {
+    "title": "A Lifetime of Islands: Burnt Island",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2014,
+    "short": "A Lifetime of Islands, Burnt Island",
+    "url": "https://alifetimeofislands.blogspot.com/2014/04/island-212-burnt-island-st-agnes-isles.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-tolls": {
+    "title": "A Lifetime of Islands: Toll's Island",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2014,
+    "short": "A Lifetime of Islands, Toll's Island",
+    "url": "https://alifetimeofislands.blogspot.com/2014/04/island-217-tolls-island-st-marys-isles.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-rat": {
+    "title": "A Lifetime of Islands: Rat Island",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2014,
+    "short": "A Lifetime of Islands, Rat Island",
+    "url": "https://alifetimeofislands.blogspot.com/2014/04/island-218-rat-island-st-marys-isles-of.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-st-marys": {
+    "title": "A Lifetime of Islands: St Mary's",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2011,
+    "short": "A Lifetime of Islands, St Mary's",
+    "url": "https://alifetimeofislands.blogspot.com/2011/03/island-48-st-marys-isles-of-scilly.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-tresco": {
+    "title": "A Lifetime of Islands: Tresco",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2011,
+    "short": "A Lifetime of Islands, Tresco",
+    "url": "https://alifetimeofislands.blogspot.com/2011/03/island-46-tresco-isles-of-scilly.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-st-agnes": {
+    "title": "A Lifetime of Islands: St Agnes",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2011,
+    "short": "A Lifetime of Islands, St Agnes",
+    "url": "https://alifetimeofislands.blogspot.com/2011/03/island-49-st-agnes-isles-of-scilly.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-st-martins": {
+    "title": "A Lifetime of Islands: St Martin's",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2011,
+    "short": "A Lifetime of Islands, St Martin's",
+    "url": "https://alifetimeofislands.blogspot.com/2011/03/island-51-st-martins-isles-of-scilly.html",
+    "rights": "All rights reserved. Told here in our own words."
+  },
+  "islands-bryher": {
+    "title": "A Lifetime of Islands: Bryher",
+    "by": "a visitor who blogs under the name St Kilda",
+    "year": 2011,
+    "short": "A Lifetime of Islands, Bryher",
+    "url": "https://alifetimeofislands.blogspot.com/2011/03/island-47-bryher-isles-of-scilly.html",
+    "rights": "All rights reserved. Told here in our own words."
   }
 }
